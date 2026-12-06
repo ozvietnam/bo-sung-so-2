@@ -12,5 +12,6 @@ Máy dựng từ hs-code-api origin/main 506cd5736. Mỗi đợt ≤ 8 nhóm, ch
 - [ ] Đợt 10 Ch.29c: P21 2925 2926 2929 2930 — soạn 4/4 ĐẠT → đang PB Carbon (u/2, sau P20) · P22 2931 2932 2933 2934 — soạn 4/4 ĐẠT → chờ PB
 - [ ] Đợt 11 Ch.29d: P23 2935 2936 2937 2938 — soạn 4/4 ĐẠT → chờ PB
 - [ ] Đợt 12 Ch.29e+72a: P24 2939 2941 7202 7203 — soạn 4/4 ĐẠT → chờ PB
-- [ ] Đợt 13 Ch.72b: P25 7204 7206 7208 7209 — đang soạn (u/4) · P26 7212 7214 7215 7217 — đang soạn (u/1, sau chốt P18+P19)
-- [ ] Đợt 14+ Ch.72 (còn 7)… canh-studio dựng gói khi đợt trước xong.
+- [ ] Đợt 13 Ch.72b: P25 7204 7206 7208 7209 — soạn 4/4 ĐẠT → chờ PB · P26 7212 7214 7215 7217 — đang soạn (u/1, sau chốt P18+P19)
+- [ ] Đợt 14 Ch.72c: P27 7218 7222 7224 7225 — đang soạn (u/4)
+- [ ] Đợt 15+ Ch.72 (còn 7227 7228 7229), rồi chương khác… canh-studio dựng gói khi đợt trước xong.
