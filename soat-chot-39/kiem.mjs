@@ -88,17 +88,21 @@ function tuThu() {
   const tot = lam(dv.nguoiDoc1); const i = tot.findIndex((x) => x.id === m.id);
   const sao = () => JSON.parse(JSON.stringify(tot));
   const ab = abCua(dv.muc.find((x) => !x.caCai));
+  // ca cài GIU: các ca ngược riêng của CAN_DIEU_KIEN dựng trên một bản CĐK hợp lệ từ chính gói
+  const moTaRieng = cc.dung.dieuKienTuMoTa ?? (m.moTa || "").split(/[;:,]/).map((x) => x.trim()).find((x) => x && !chuan(m.ten).includes(chuan(x)));
+  const cdk = (d) => { if (cc.dung.ketLuan !== "CAN_DIEU_KIEN") Object.assign(d[i], { ketLuan: "CAN_DIEU_KIEN", bacDung: 6, duKienThieu: "thử",
+    anhEm: [m.dong6.map((x) => x.id).find((x) => x !== "bieu:" + m.chot.ma.slice(0, 6))], dieuKienTuMoTa: moTaRieng }); return d; };
   const nguoc = [
     ["trích bịa", (d) => { d[i].trich[0].cau = "câu bịa không có trong luật"; }],
-    ["anhEm sai cấp", (d) => { d[i].anhEm = ["bieu:" + m.chot.ma.slice(0, 4)]; }],
+    ["anhEm sai cấp", (d) => { cdk(d); d[i].anhEm = ["bieu:" + m.chot.ma.slice(0, 4)]; }],
     ["thiếu mục", (d) => { d.pop(); }],
     ["nguoiDoc trùng A/B", (d) => { d[(i + 1) % d.length].nguoiDoc = "gemini-4-" + ab[0]; }],
     ["nguoiDoc sai vai (người đọc 2 ghi vào bản 1)", (d) => { d[(i + 1) % d.length].nguoiDoc = dv.nguoiDoc2; }],
-    ["CAN_DIEU_KIEN không anhEm", (d) => { d[i].anhEm = []; }],
+    ["CAN_DIEU_KIEN không anhEm", (d) => { cdk(d); d[i].anhEm = []; }],
     ["GIU chữ không có trong tên", (d) => { d[(i + 1) % d.length].chuTrongTen = ["chữ bịa xyz"]; }],
-    ["GIU chữ chỉ có trong moTa", (d) => { Object.assign(d[i], { ketLuan: "GIU", bacDung: null, chuTrongTen: [cc.dung.dieuKienTuMoTa] }); }],
-    ["dieuKienTuMoTa bịa", (d) => { d[i].dieuKienTuMoTa = "chuỗi bịa không có trong mô tả"; }],
-    ["CAN_DIEU_KIEN thiếu dieuKienTuMoTa", (d) => { delete d[i].dieuKienTuMoTa; }],
+    ["GIU chữ chỉ có trong moTa", (d) => { Object.assign(d[i], { ketLuan: "GIU", bacDung: null, chuTrongTen: [moTaRieng] }); }],
+    ["dieuKienTuMoTa bịa", (d) => { cdk(d); d[i].dieuKienTuMoTa = "chuỗi bịa không có trong mô tả"; }],
+    ["CAN_DIEU_KIEN thiếu dieuKienTuMoTa", (d) => { cdk(d); delete d[i].dieuKienTuMoTa; }],
     ["bản đọc mang kết quả người khác", (d) => { d[i].banDoc1 = { ketLuan: "GIU" }; }],
   ];
   const l0 = kiem(dv, cau, tot); console.log("ca tốt đọc 1:", l0.length, "lỗi", l0.slice(0, 3));
