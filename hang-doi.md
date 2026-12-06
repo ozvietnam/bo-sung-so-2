@@ -9,6 +9,7 @@ Máy dựng từ hs-code-api origin/main 506cd5736. Mỗi đợt ≤ 8 nhóm, ch
 - [x] Đợt 7 Ch.85: P15 8524 8532 8533 8535 — chốt đồng ý 12/12 + áp, 4/4 ĐẠT · P16 8545 8546 8547 8549 — chốt đồng ý 11/11 + áp, 4/4 ĐẠT
 - [ ] Đợt 8 Ch.29a: P17 2901 2902 2903 2910 — PB Carbon GIU46/SUA20 → đang Argon chốt (u/1) · P18 2912 2914 2915 2916 — soạn 4/4 ĐẠT → đang PB Carbon (u/2)
 - [ ] Đợt 9 Ch.29b: P19 2917 2918 2919 2920 — soạn 4/4 ĐẠT → đang PB Carbon (u/2, sau P18) · P20 2921 2922 2923 2924 — soạn 4/4 ĐẠT → chờ PB
-- [ ] Đợt 10 Ch.29c: P21 2925 2926 2929 2930 — soạn 4/4 ĐẠT → chờ PB · P22 2931 2932 2933 2934 — đang soạn (u/4)
+- [ ] Đợt 10 Ch.29c: P21 2925 2926 2929 2930 — soạn 4/4 ĐẠT → chờ PB · P22 2931 2932 2933 2934 — soạn 4/4 ĐẠT → chờ PB
 - [ ] Đợt 11 Ch.29d: P23 2935 2936 2937 2938 — đang soạn (u/1, sau chốt P17)
-- [ ] Đợt 12+ Ch.29 (còn 2939 2941), Ch.72 (17)… canh-studio dựng gói khi đợt trước xong.
+- [ ] Đợt 12 Ch.29e+72a: P24 2939 2941 7202 7203 — đang soạn (u/4)
+- [ ] Đợt 13+ Ch.72 (còn 15)… canh-studio dựng gói khi đợt trước xong.
