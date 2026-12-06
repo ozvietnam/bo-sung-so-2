@@ -1,6 +1,6 @@
 import json,subprocess,os,sys
 REPO="/tmp/bss-wt"; OUT=os.path.expanduser("~/bo-sung-so-2")
-ds=json.load(open("os.path.expanduser("~/bo-sung-so-2/may/nhom-thieu-t6.json")")); chon=sys.argv[1].split(",")
+ds=json.load(open(os.path.expanduser("~/bo-sung-so-2/may/nhom-thieu-t6.json"))); chon=sys.argv[1].split(",")
 idx={o["n"]:o for o in ds}
 os.makedirs(OUT+"/dau-vao",exist_ok=True)
 for n in chon:
