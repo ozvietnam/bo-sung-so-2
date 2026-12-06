@@ -8,13 +8,13 @@ Máy dựng từ hs-code-api origin/main 506cd5736. Mỗi đợt ≤ 8 nhóm, ch
 - [x] Đợt 6 Ch.84/85: P13 8487 8505 8506 8507 · P14 8509 8514 8521 8522 — PB Carbon GIU40/SUA15 → Argon chốt đồng ý 15/15 → áp — XONG 8/8 ĐẠT, tieuChi6 35
 - [x] Đợt 7 Ch.85: P15 8524 8532 8533 8535 — chốt đồng ý 12/12 + áp, 4/4 ĐẠT · P16 8545 8546 8547 8549 — chốt đồng ý 11/11 + áp, 4/4 ĐẠT
 - [x] Đợt 8 Ch.29a: P17 2901 2902 2903 2910 — chốt 20/20 + áp, 4/4 ĐẠT · P18 2912 2914 2915 2916 — chốt 5/5 + áp, 4/4 ĐẠT
-- [ ] Đợt 9 Ch.29b: P19 2917 2918 2919 2920 — chốt 33/33 + áp, 4/4 ĐẠT · P20 2921 2922 2923 2924 — PB GIU42/SUA9 → đang Argon chốt (u/1)
-- [ ] Đợt 10 Ch.29c: P21 2925 2926 2929 2930 — PB GIU12/SUA8 → đang Argon chốt (u/1) · P22 2931 2932 2933 2934 — soạn 4/4 ĐẠT → đang PB Carbon (u/2)
+- [x] Đợt 9 Ch.29b: P19 2917 2918 2919 2920 — chốt 33/33 + áp, 4/4 ĐẠT · P20 2921 2922 2923 2924 — PB GIU42/SUA9 → đang Argon chốt (u/1)
+- [ ] Đợt 10 Ch.29c: P21 2925 2926 2929 2930 — chốt 8/8 + áp, 4/4 ĐẠT
 - [ ] Đợt 11 Ch.29d: P23 2935 2936 2937 2938 — soạn 4/4 ĐẠT → đang PB Carbon (u/2, sau P22)
 - [ ] Đợt 12 Ch.29e+72a: P24 2939 2941 7202 7203 — soạn 4/4 ĐẠT → chờ PB
 - [ ] Đợt 13 Ch.72b: P25 7204 7206 7208 7209 — soạn 4/4 ĐẠT → chờ PB · P26 7212 7214 7215 7217 — soạn 4/4 ĐẠT → chờ PB
 - [ ] Đợt 14 Ch.72c: P27 7218 7222 7224 7225 — soạn 4/4 ĐẠT → chờ PB
-- [ ] Đợt 15 Ch.72d+04: P28 7227 7228 7229 0402 — đang soạn (u/4)
-- [ ] Đợt 16 Ch.16-19: P29 1604 1605 1702 1901 — đang soạn (u/1, sau chốt P20+P21)
+- [ ] Đợt 15 Ch.72d+04: P28 7227 7228 7229 0402 — soạn 4/4 ĐẠT → chờ PB
+- [ ] Đợt 16 Ch.16-19: P29 1604 1605 1702 1901 — soạn 4/4 ĐẠT → chờ PB
 - **TẠM DỪNG DỰNG GÓI MỚI từ P29 trở đi (06/12, chờ dev chính #1830).** P28, P29 đã giao trước lệnh → để chạy xong; phần đã soạn (tới P29) làm nốt PB → chốt → áp khi dòng rảnh, xếp sau Việc B soát chốt 84.
 - [ ] Đợt 17+ (TẠM DỪNG) theo thứ tự nhom-thieu-t6 (2101 2106 2202 2702…) canh-studio dựng gói khi đợt trước xong.
