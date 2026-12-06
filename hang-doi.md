@@ -12,8 +12,8 @@ Máy dựng từ hs-code-api origin/main 506cd5736. Mỗi đợt ≤ 8 nhóm, ch
 - [x] Đợt 10 Ch.29c: P21 2925 2926 2929 2930 — chốt 8/8 + áp, 4/4 ĐẠT · P22 2931 2932 2933 2934 — chốt 29/29 + áp, 4/4 ĐẠT
 - [x] Đợt 11 Ch.29d: P23 2935 2936 2937 2938 — chốt 5/5 + áp, 4/4 ĐẠT
 - [x] Đợt 12 Ch.29e+72a: P24 2939 2941 7202 7203 — soạn 4/4 ĐẠT · PB Hydrogen · chốt Argon (in chat, ráp tay 07/12): 2939 sửa 9, 2941 giữ 6, 7202 sửa 2, 7203 sửa 1
-- [ ] Đợt 13 Ch.72b: P25 7204 7206 7208 7209 — XONG chốt Argon 07/12: 7204 sửa 7, 7206 sửa 4, 7208 sửa 14 xoá 2, 7209 sửa 10 · P26 7212 7214 7215 7217 — PB Hydrogen GIU12/SUA9 → chờ Argon chốt
-- [ ] Đợt 14 Ch.72c: P27 7218 7222 7224 7225 — PB Hydrogen SUA18 → chờ Argon chốt
+- [x] Đợt 13 Ch.72b: P25 7204 7206 7208 7209 — XONG chốt Argon 07/12: 7204 sửa 7, 7206 sửa 4, 7208 sửa 14 xoá 2, 7209 sửa 10 · P26 7212 7214 7215 7217 — PB Hydrogen GIU12/SUA9 · Argon chốt đồng ý 9/9 + áp, 4/4 ĐẠT
+- [x] Đợt 14 Ch.72c: P27 7218 7222 7224 7225 — PB Hydrogen SUA18 · Argon chốt đồng ý 18/18 + áp, 4/4 ĐẠT
 - [ ] Đợt 15 Ch.72d+04: P28 7227 7228 7229 0402 — soạn 4/4 ĐẠT → chờ PB
 - [ ] Đợt 16 Ch.16-19: P29 1604 1605 1702 1901 — soạn 4/4 ĐẠT → chờ PB
 - **TẠM DỪNG DỰNG GÓI MỚI từ P29 trở đi (06/12, chờ dev chính #1830).** P28, P29 đã giao trước lệnh → để chạy xong; phần đã soạn (tới P29) làm nốt PB → chốt → áp khi dòng rảnh, xếp sau Việc B soát chốt 84.
