@@ -21,7 +21,9 @@ export function kiem(dauVao, cau, dong, vai = "doc1", phu = {}) {
     if (!Array.isArray(x.trich) || !x.trich.length) L(x.id, ten + "thiếu trich");
     for (const t of x.trich || []) {
       const g = cau[t.id]; if (g == null) { L(x.id, ten + "trich id không có trong gói: " + t.id); continue; }
-      if (!chuan(t.cau) || !chuan(g).includes(chuan(t.cau))) L(x.id, ten + "trich không phải nguyên văn của " + t.id);
+      // gói có chỗ cắt câu bằng "…": chấp nhận trích cắt đuôi "…" nếu phần trước (≥ 20 ký tự) là nguyên văn
+      const q = chuan(t.cau), qc = q.replace(/\s*(?:…|\.\.\.)$/, "");
+      if (!q || !(chuan(g).includes(q) || (qc !== q && qc.length >= 20 && chuan(g).includes(qc)))) L(x.id, ten + "trich không phải nguyên văn của " + t.id);
     }
     if (!chuan(x.lyDo)) L(x.id, ten + "thiếu lyDo");
     const ma = m.chot.ma;
