@@ -1,0 +1,147 @@
+{
+ "nhom": "0402",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "040210",
+   "fact": "loaiSuaVaKemCoDacHoacPhaDuong0402",
+   "op": "=",
+   "value": "powder_granules_or_other_solid_forms_fat_not_exceeding_1_5_percent",
+   "hoi": "Có phải sữa và kem, cô đặc hoặc đã pha thêm đường hoặc chất tạo ngọt khác, ở dạng bột, hạt hoặc các dạng rắn khác, có hàm lượng chất béo không quá 1,5% tính theo khối lượng (in powder, granules or other solid forms, of a fat content not exceeding 1.5% (by weight) - phân nhóm 0402.10) không?",
+   "nguon": "wco.040210",
+   "trich": "040210 Dairy produce; milk and cream, concentrated or containing added sugar or other sweetening matter, in powder, granules or other solid forms, of a fat content not exceeding 1.5% (by weight)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 0402.10' và dùng chung một fact kèm chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole kèm điều kiện không phải dạng nhão (theo Chú giải phân nhóm 0402.10, 0402.21 và 0402.29 trong nhom0402.nhom).",
+    "sua": {
+     "hs6": "040210",
+     "fact": "laSuaHoacKemCoDacHoacPhaDuongChatTaoNgotKhacDangBotHatHoacDangRanKhacKhongPhaiDangNhaoHamLuongChatBeoKhongQua1_5PhanTramKhoiLuong",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.040210",
+     "trich": "040210 Dairy produce; milk and cream, concentrated or containing added sugar or other sweetening matter, in powder, granules or other solid forms, of a fat content not exceeding 1.5% (by weight)"
+    }
+   }
+  },
+  {
+   "hs6": "040210",
+   "fact": "khongGomSuaHoacKemCoDacDuoiDangNhao",
+   "op": "=",
+   "value": "true",
+   "hoi": "Theo Chú giải phân nhóm 0402.10, 0402.21 và 0402.29, sản phẩm thuộc phân nhóm 0402.10 có phải không gồm sữa hoặc kem cô đặc dưới dạng nhão (vốn thuộc phân nhóm 0402.91 và 0402.99) không?",
+   "nguon": "nhom0402.nhom",
+   "trich": "Phân nhóm 0402.10, 0402.21 và 0402.29.\n\nNhững phân nhóm này không gồm sữa hoặc kem cô đặc dưới dạng nhão (phân nhóm 0402.91 và 0402.99).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, value ghi chuỗi 'true' thay vì kiểu boolean true, và dư trường hoi lộ mã các phân nhóm 0402.10/0402.21/0402.29/0402.91/0402.99; chuẩn hóa thành fact Boole đúng khuôn.",
+    "sua": {
+     "hs6": "040210",
+     "fact": "khongPhaiSuaHoacKemCoDacDuoiDangNhao",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "nhom0402.nhom",
+     "trich": "Phân nhóm 0402.10, 0402.21 và 0402.29.\n\nNhững phân nhóm này không gồm sữa hoặc kem cô đặc dưới dạng nhão (phân nhóm 0402.91 và 0402.99)."
+    }
+   }
+  },
+  {
+   "hs6": "040221",
+   "fact": "loaiSuaVaKemCoDacHoacPhaDuong0402",
+   "op": "=",
+   "value": "powder_granules_or_other_solid_forms_fat_exceeding_1_5_percent_not_sweetened",
+   "hoi": "Có phải sữa và kem, cô đặc, chưa pha thêm đường hoặc chất tạo ngọt khác, ở dạng bột, hạt hoặc các dạng rắn khác, có hàm lượng chất béo trên 1,5% tính theo khối lượng (not containing added sugar or other sweetening matter, in powder, granules or other solid forms, of a fat content exceeding 1.5% (by weight) - phân nhóm 0402.21) không?",
+   "nguon": "wco.040221",
+   "trich": "040221 Dairy produce; milk and cream, concentrated, not containing added sugar or other sweetening matter, in powder, granules or other solid forms, of a fat content exceeding 1.5% (by weight)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 0402.21' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole kèm điều kiện chưa pha đường/chất tạo ngọt, không phải dạng nhão (Chú giải phân nhóm nhom0402.nhom) và chất béo trên 1,5% khối lượng.",
+    "sua": {
+     "hs6": "040221",
+     "fact": "laSuaHoacKemCoDacChuaPhaDuongChatTaoNgotKhacDangBotHatHoacDangRanKhacKhongPhaiDangNhaoHamLuongChatBeoTren1_5PhanTramKhoiLuong",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.040221",
+     "trich": "040221 Dairy produce; milk and cream, concentrated, not containing added sugar or other sweetening matter, in powder, granules or other solid forms, of a fat content exceeding 1.5% (by weight)"
+    }
+   }
+  },
+  {
+   "hs6": "040229",
+   "fact": "loaiSuaVaKemCoDacHoacPhaDuong0402",
+   "op": "=",
+   "value": "powder_granules_or_other_solid_forms_fat_exceeding_1_5_percent_sweetened",
+   "hoi": "Có phải sữa và kem, đã pha thêm đường hoặc chất tạo ngọt khác, ở dạng bột, hạt hoặc các dạng rắn khác, có hàm lượng chất béo trên 1,5% tính theo khối lượng (containing added sugar or other sweetening matter, in powder, granules or other solid forms, of a fat content exceeding 1.5% (by weight) - phân nhóm 0402.29) không?",
+   "nguon": "wco.040229",
+   "trich": "040229 Dairy produce; milk and cream, containing added sugar or other sweetening matter, in powder, granules or other solid forms, of a fat content exceeding 1.5% (by weight)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 0402.29' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole kèm điều kiện đã pha đường/chất tạo ngọt, không phải dạng nhão (Chú giải phân nhóm nhom0402.nhom) và chất béo trên 1,5% khối lượng.",
+    "sua": {
+     "hs6": "040229",
+     "fact": "laSuaHoacKemDaPhaDuongHoacChatTaoNgotKhacDangBotHatHoacDangRanKhacKhongPhaiDangNhaoHamLuongChatBeoTren1_5PhanTramKhoiLuong",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.040229",
+     "trich": "040229 Dairy produce; milk and cream, containing added sugar or other sweetening matter, in powder, granules or other solid forms, of a fat content exceeding 1.5% (by weight)"
+    }
+   }
+  },
+  {
+   "hs6": "040291",
+   "fact": "loaiSuaVaKemCoDacHoacPhaDuong0402",
+   "op": "=",
+   "value": "other_than_solid_forms_not_sweetened",
+   "hoi": "Có phải sữa và kem, cô đặc, chưa pha thêm đường hoặc chất tạo ngọt khác, trừ dạng bột, hạt hoặc các dạng rắn khác (not containing added sugar or other sweetening matter, other than in powder, granules or other solid forms - phân nhóm 0402.91) không?",
+   "nguon": "wco.040291",
+   "trich": "040291 Dairy produce; milk and cream, concentrated, not containing added sugar or other sweetening matter, other than in powder, granules or other solid forms",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 0402.91' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole nêu rõ chưa pha đường/chất tạo ngọt và không ở dạng bột/hạt/rắn (kể cả dạng lỏng hoặc dạng nhão theo Chú giải phân nhóm trong nhom0402.nhom).",
+    "sua": {
+     "hs6": "040291",
+     "fact": "laSuaHoacKemCoDacChuaPhaDuongChatTaoNgotKhacKhongODangBotHatHoacDangRanKhacKeCaDangLongHoacDangNhao",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.040291",
+     "trich": "040291 Dairy produce; milk and cream, concentrated, not containing added sugar or other sweetening matter, other than in powder, granules or other solid forms"
+    }
+   }
+  },
+  {
+   "hs6": "040299",
+   "fact": "loaiSuaVaKemCoDacHoacPhaDuong0402",
+   "op": "=",
+   "value": "other_than_solid_forms_sweetened",
+   "hoi": "Có phải sữa và kem, đã pha thêm đường hoặc chất tạo ngọt khác, trừ dạng bột, hạt hoặc các dạng rắn khác (containing added sugar or other sweetening matter, other than in powder, granules or other solid forms - phân nhóm 0402.99) không?",
+   "nguon": "wco.040299",
+   "trich": "040299 Dairy produce; milk and cream, containing added sugar or other sweetening matter, other than in powder, granules or other solid forms",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 0402.99' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole nêu rõ đã pha thêm đường/chất tạo ngọt và không ở dạng bột/hạt/rắn (kể cả dạng lỏng hoặc dạng nhão theo Chú giải phân nhóm trong nhom0402.nhom).",
+    "sua": {
+     "hs6": "040299",
+     "fact": "laSuaHoacKemDaPhaDuongHoacChatTaoNgotKhacKhongODangBotHatHoacDangRanKhacKeCaDangLongHoacDangNhao",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.040299",
+     "trich": "040299 Dairy produce; milk and cream, containing added sugar or other sweetening matter, other than in powder, granules or other solid forms"
+    }
+   }
+  }
+ ],
+ "khongTimThay": []
+}

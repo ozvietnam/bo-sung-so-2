@@ -1,0 +1,55 @@
+{
+ "nhom": "7229",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "722920",
+   "fact": "loaiDayThepHopKimKhac7229",
+   "op": "=",
+   "value": "of_silico_manganese_steel",
+   "hoi": "Có phải dây bằng thép hợp kim khác là thép silic-mangan (Steel, alloy; wire, of silico-manganese steel - phân nhóm 7229.20) không?",
+   "nguon": "wco.722920",
+   "trich": "722920 Steel, alloy; wire, of silico-manganese steel",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7229.20' và dùng chung một fact kèm chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole cho dây (Chú giải 1(o) Chương 72) bằng thép silic-mangan (Chú giải phân nhóm 1(e) Chương 72).",
+    "sua": {
+     "hs6": "722920",
+     "fact": "laDayBangThepSilicMangan",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.722920",
+     "trich": "722920 Steel, alloy; wire, of silico-manganese steel"
+    }
+   }
+  },
+  {
+   "hs6": "722990",
+   "fact": "loaiDayThepHopKimKhac7229",
+   "op": "=",
+   "value": "of_materials_other_than_silico_manganese_steel",
+   "hoi": "Có phải dây bằng thép hợp kim khác không phải thép silic-mangan (Steel, alloy; wire, of materials other than silico-manganese steel - phân nhóm 7229.90) không?",
+   "nguon": "wco.722990",
+   "trich": "722990 Steel, alloy; wire, of materials other than silico-manganese steel",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7229.90' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole cho dây bằng thép hợp kim khác (Chú giải 1(f) Chương 72) không phải thép silic-mangan.",
+    "sua": {
+     "hs6": "722990",
+     "fact": "laDayBangThepHopKimKhacKhongPhaiThepSilicMangan",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.722990",
+     "trich": "722990 Steel, alloy; wire, of materials other than silico-manganese steel"
+    }
+   }
+  }
+ ],
+ "khongTimThay": []
+}
