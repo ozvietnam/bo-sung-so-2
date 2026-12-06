@@ -16,4 +16,5 @@ Máy dựng từ hs-code-api origin/main 506cd5736. Mỗi đợt ≤ 8 nhóm, ch
 - [ ] Đợt 14 Ch.72c: P27 7218 7222 7224 7225 — soạn 4/4 ĐẠT → chờ PB
 - [ ] Đợt 15 Ch.72d+04: P28 7227 7228 7229 0402 — đang soạn (u/4)
 - [ ] Đợt 16 Ch.16-19: P29 1604 1605 1702 1901 — đang soạn (u/1, sau chốt P20+P21)
-- [ ] Đợt 17+ theo thứ tự nhom-thieu-t6 (2101 2106 2202 2702…) canh-studio dựng gói khi đợt trước xong.
+- **TẠM DỪNG DỰNG GÓI MỚI từ P29 trở đi (06/12, chờ dev chính #1830).** P28, P29 đã giao trước lệnh → để chạy xong; phần đã soạn (tới P29) làm nốt PB → chốt → áp khi dòng rảnh, xếp sau Việc B soát chốt 84.
+- [ ] Đợt 17+ (TẠM DỪNG) theo thứ tự nhom-thieu-t6 (2101 2106 2202 2702…) canh-studio dựng gói khi đợt trước xong.
