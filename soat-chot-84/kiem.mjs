@@ -22,11 +22,13 @@ export function kiem(dauVao, cau, dong, vai = "doc") {
     const ma = m.chot.ma;
     if (k === "GIU") {
       if (x.bacDung != null) L(x.id, ten + "GIU thì bacDung = null");
-      const c = [].concat(x.chuTrongTen || []); const nguon = chuan((m.ten || "") + " " + (m.moTa || "")).toLowerCase();
-      if (!c.length || c.some((s) => !chuan(s) || !nguon.includes(chuan(s).toLowerCase()))) L(x.id, ten + "GIU phải có chuTrongTen là chữ nguyên văn trong tên/mô tả");
+      const c = [].concat(x.chuTrongTen || []); const nguon = chuan(m.ten || "").toLowerCase();
+      if (!c.length || c.some((s) => !chuan(s) || !nguon.includes(chuan(s).toLowerCase()))) L(x.id, ten + "GIU phải có chuTrongTen là chữ nguyên văn trong TÊN (không lấy từ moTa)");
     } else {
       if (![4, 6, 8].includes(x.bacDung)) L(x.id, ten + "bacDung phải là 4|6|8");
-      if (k === "CAN_DIEU_KIEN") { if (!chuan(x.duKienThieu)) L(x.id, ten + "thiếu duKienThieu"); if (!(x.anhEm || []).length) L(x.id, ten + "CAN_DIEU_KIEN cần ≥1 anhEm"); }
+      if (k === "CAN_DIEU_KIEN") { if (!chuan(x.duKienThieu)) L(x.id, ten + "thiếu duKienThieu"); if (!(x.anhEm || []).length) L(x.id, ten + "CAN_DIEU_KIEN cần ≥1 anhEm");
+        if (!("dieuKienTuMoTa" in x)) L(x.id, ten + "CAN_DIEU_KIEN thiếu trường dieuKienTuMoTa (chuỗi con moTa hoặc null)");
+        else if (x.dieuKienTuMoTa != null && (!chuan(x.dieuKienTuMoTa) || !chuan(m.moTa).toLowerCase().includes(chuan(x.dieuKienTuMoTa).toLowerCase()))) L(x.id, ten + "dieuKienTuMoTa không phải chuỗi con nguyên văn của moTa"); }
       const ids = trongGoi(m); const re = { 4: /^bieu:\d{4}$/, 6: /^bieu:\d{6}$/, 8: /^bieu:\d{8}$/ }[x.bacDung];
       const cha = { 4: "", 6: ma.slice(0, 4), 8: ma.slice(0, 6) }[x.bacDung] ?? "";
       for (const a of x.anhEm || []) {
@@ -61,7 +63,7 @@ function tuThu() {
   const [dv, cau] = doc(1); const m = dv.muc.find((x) => x.id === "t84:0016");
   const nd = "gemini-4-carbon";
   const tot = dv.muc.map((x) => x.id === m.id
-    ? { id: m.id, ketLuan: "CAN_DIEU_KIEN", bacDung: 6, duKienThieu: "van có dùng trong truyền động thuỷ lực/khí nén hay không", anhEm: ["bieu:848180"], trich: [{ id: "bieu:848120", cau: "Van dùng trong truyền động dầu thủy lực hoặc khí nén" }], lyDo: "thử", nguoiDoc: nd }
+    ? { id: m.id, ketLuan: "CAN_DIEU_KIEN", bacDung: 6, duKienThieu: "van có dùng trong truyền động thuỷ lực/khí nén hay không", anhEm: ["bieu:848180"], dieuKienTuMoTa: "truyền động dầu thủy lực", trich: [{ id: "bieu:848120", cau: "Van dùng trong truyền động dầu thủy lực hoặc khí nén" }], lyDo: "thử", nguoiDoc: nd }
     : { id: x.id, ketLuan: "GIU", bacDung: null, chuTrongTen: [x.ten.slice(0, 3)], trich: [{ id: "bieu:" + x.chot.ma, cau: cau["bieu:" + x.chot.ma].slice(0, 5) }], lyDo: "thử", nguoiDoc: nd });
   const sao = () => JSON.parse(JSON.stringify(tot)); const i = tot.findIndex((x) => x.id === m.id);
   const nguoc = [
@@ -71,6 +73,9 @@ function tuThu() {
     ["nguoiDoc trùng A/B", (d) => { d[i].nguoiDoc = "gemini-4-argon"; }],
     ["CAN_DIEU_KIEN không anhEm", (d) => { d[i].anhEm = []; }],
     ["GIU chữ không có trong tên", (d) => { d[(i + 1) % d.length].chuTrongTen = ["chữ bịa xyz"]; }],
+    ["GIU chữ chỉ có trong moTa", (d) => { Object.assign(d[i], { ketLuan: "GIU", bacDung: null, chuTrongTen: ["truyền động dầu thủy lực"] }); }],
+    ["dieuKienTuMoTa bịa", (d) => { d[i].dieuKienTuMoTa = "dùng cho khí nén áp cao"; }],
+    ["CAN_DIEU_KIEN thiếu dieuKienTuMoTa", (d) => { delete d[i].dieuKienTuMoTa; }],
   ];
   const l0 = kiem(dv, cau, tot); console.log("ca tốt:", l0.length, "lỗi", l0.slice(0, 3));
   let ok = l0.length === 0;
