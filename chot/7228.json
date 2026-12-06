@@ -1,0 +1,284 @@
+{
+ "nhom": "7228",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [
+  {
+   "dieuKien": "Thanh và que rỗng bằng sắt hoặc thép không đúng như định nghĩa thanh và que rỗng thích hợp cho các mũi khoan tại Chú giải 1(p) Chương 72",
+   "sangNhom": "7304",
+   "nguon": "ch72.chuong",
+   "trich": "Thanh và que rỗng với mặt cắt ngang bất kỳ, thích hợp cho các mũi khoan, kích thước bên ngoài lớn nhất của mặt cắt ngang trên 15 mm nhưng không quá 52 mm, và kích thước bên trong lớn nhất của mặt cắt không quá 1/2 kích thước bên ngoài lớn nhất. Thanh và que rỗng bằng sắt hoặc thép không đúng như định nghĩa này được phân loại vào nhóm 73.04.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "dieuKien cũ chỉ dẫn chiếu tên Chú giải 1(p) Chương 72 mà chưa nêu rõ các ngưỡng kích thước cụ thể của câu luật; bổ sung đầy đủ điều kiện hình học từ ch72.chuong vào dieuKien để tự đủ nghĩa.",
+    "sua": {
+     "dieuKien": "Thanh và que rỗng bằng sắt hoặc thép không thích hợp cho các mũi khoan, hoặc có kích thước bên ngoài lớn nhất của mặt cắt ngang không nằm trong khoảng trên 15 mm đến không quá 52 mm, hoặc kích thước bên trong lớn nhất của mặt cắt vượt quá 1/2 kích thước bên ngoài lớn nhất",
+     "sangNhom": "7304",
+     "nguon": "ch72.chuong",
+     "trich": "Thanh và que rỗng với mặt cắt ngang bất kỳ, thích hợp cho các mũi khoan, kích thước bên ngoài lớn nhất của mặt cắt ngang trên 15 mm nhưng không quá 52 mm, và kích thước bên trong lớn nhất của mặt cắt không quá 1/2 kích thước bên ngoài lớn nhất. Thanh và que rỗng bằng sắt hoặc thép không đúng như định nghĩa này được phân loại vào nhóm 73.04."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: bổ sung đầy đủ các ngưỡng kích thước hình học của thanh và que khoan rỗng theo nguyên văn Chú giải 1(p) Chương 72 tại ch72.chuong vào dieuKien để tự đủ nghĩa."
+   }
+  }
+ ],
+ "phanBiet": [
+  {
+   "nhomNay": "7228",
+   "nhomKia": "7304",
+   "tieuChi": "thanhQueRongThoaDinhNghiaChuGiai1p",
+   "hoi": "Thanh và que rỗng bằng sắt hoặc thép có không đúng như định nghĩa thanh và que rỗng thích hợp cho các mũi khoan tại Chú giải 1(p) Chương 72 (kích thước bên ngoài lớn nhất của mặt cắt ngang trên 15 mm nhưng không quá 52 mm, và kích thước bên trong lớn nhất của mặt cắt không quá 1/2 kích thước bên ngoài lớn nhất) nên phải phân loại vào nhóm 73.04 không?",
+   "neuCo": "7304",
+   "neuKhong": "7228",
+   "nguon": "ch72.chuong",
+   "trich": "Thanh và que rỗng với mặt cắt ngang bất kỳ, thích hợp cho các mũi khoan, kích thước bên ngoài lớn nhất của mặt cắt ngang trên 15 mm nhưng không quá 52 mm, và kích thước bên trong lớn nhất của mặt cắt không quá 1/2 kích thước bên ngoài lớn nhất. Thanh và que rỗng bằng sắt hoặc thép không đúng như định nghĩa này được phân loại vào nhóm 73.04.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Ba lỗi ở phanBiet[0]: (1) dư các trường nhomNay, nhomKia, tieuChi ngoài khuôn AGENTS.md; (2) câu hỏi hoi lộ mã đích 'nhóm 73.04'; (3) đặt câu hỏi phủ định lủng củng ('có không đúng như định nghĩa...') mà không ràng buộc điều kiện hàng phải là thanh và que rỗng. Sửa lại thành câu hỏi Có/Không chuẩn khuôn.",
+    "sua": {
+     "hoi": "Hàng có phải là thanh và que rỗng bằng sắt hoặc thép nhưng không thích hợp cho mũi khoan, hoặc có kích thước bên ngoài lớn nhất không nằm trong khoảng trên 15 mm đến 52 mm, hoặc kích thước bên trong lớn nhất vượt quá 1/2 kích thước bên ngoài lớn nhất không?",
+     "neuCo": "7304",
+     "neuKhong": "7228",
+     "nguon": "ch72.chuong",
+     "trich": "Thanh và que rỗng với mặt cắt ngang bất kỳ, thích hợp cho các mũi khoan, kích thước bên ngoài lớn nhất của mặt cắt ngang trên 15 mm nhưng không quá 52 mm, và kích thước bên trong lớn nhất của mặt cắt không quá 1/2 kích thước bên ngoài lớn nhất. Thanh và que rỗng bằng sắt hoặc thép không đúng như định nghĩa này được phân loại vào nhóm 73.04."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: bỏ các trường ngoài khuôn AGENTS.md, bỏ cụm lộ mã đích 'nhóm 73.04' và chuyển sang câu hỏi Có/Không nêu rõ điều kiện thanh và que rỗng bằng sắt hoặc thép không đáp ứng định nghĩa Chú giải 1(p) Chương 72 tại ch72.chuong."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "722810",
+   "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+   "op": "=",
+   "value": "bars_and_rods_of_high_speed_steel",
+   "hoi": "Có phải thanh và que bằng thép gió (Steel, alloy; bars and rods, of high speed steel - phân nhóm 7228.10) không?",
+   "nguon": "wco.722810",
+   "trich": "722810 Steel, alloy; bars and rods, of high speed steel",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7228.10' và dùng chung một fact kèm chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole cho thanh và que khác (không rỗng) bằng thép gió (Chú giải phân nhóm 1(d) Chương 72).",
+    "sua": {
+     "hs6": "722810",
+     "fact": "laThanhVaQueKhacBangThepGioKhongPhaiThanhKhoanRong",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.722810",
+     "trich": "722810 Steel, alloy; bars and rods, of high speed steel"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: chuẩn hóa đúng khuôn tieuChi6 theo AGENTS.md (fact Boole riêng cho thanh và que khác không phải thanh khoan rỗng bằng thép gió theo wco.722810 và Chú giải phân nhóm 1(d) Chương 72, thêm donVi: null, bỏ trường hoi lộ mã đích)."
+   }
+  },
+  {
+   "hs6": "722820",
+   "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+   "op": "=",
+   "value": "bars_and_rods_of_silico_manganese_steel",
+   "hoi": "Có phải thanh và que bằng thép silic-mangan (Steel, alloy; bars and rods, of silico-manganese steel - phân nhóm 7228.20) không?",
+   "nguon": "wco.722820",
+   "trich": "722820 Steel, alloy; bars and rods, of silico-manganese steel",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7228.20' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole cho thanh và que khác (không rỗng) bằng thép silic-mangan (Chú giải phân nhóm 1(e) Chương 72).",
+    "sua": {
+     "hs6": "722820",
+     "fact": "laThanhVaQueKhacBangThepSilicManganKhongPhaiThanhKhoanRong",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.722820",
+     "trich": "722820 Steel, alloy; bars and rods, of silico-manganese steel"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: chuẩn hóa đúng khuôn tieuChi6 theo AGENTS.md (fact Boole riêng cho thanh và que khác không phải thanh khoan rỗng bằng thép silic-mangan theo wco.722820 và Chú giải phân nhóm 1(e) Chương 72, thêm donVi: null, bỏ trường hoi lộ mã đích)."
+   }
+  },
+  {
+   "hs6": "722830",
+   "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+   "op": "=",
+   "value": "bars_and_rods_hot_rolled_hot_drawn_or_extruded",
+   "hoi": "Có phải thanh và que khác bằng thép hợp kim khác, chưa được gia công quá mức cán nóng, kéo nóng hoặc ép đùn qua khuôn (Steel, alloy; bars and rods, hot-rolled, hot-drawn or extruded - phân nhóm 7228.30) không?",
+   "nguon": "wco.722830",
+   "trich": "722830 Steel, alloy; bars and rods, hot-rolled, hot-drawn or extruded",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7228.30' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole nêu rõ điều kiện không thuộc 7228.10–7228.20 và chưa gia công quá mức cán nóng, kéo nóng hoặc ép đùn.",
+    "sua": {
+     "hs6": "722830",
+     "fact": "laThanhVaQueKhacBangThepHopKimKhacKhongThuoc722810Va722820ChuaGiaCongQuaMucCanNongKeoNongHoacEpDun",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.722830",
+     "trich": "722830 Steel, alloy; bars and rods, hot-rolled, hot-drawn or extruded"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: chuẩn hóa đúng khuôn tieuChi6 theo AGENTS.md (fact Boole riêng nêu rõ điều kiện thanh và que khác bằng thép hợp kim khác không thuộc 7228.10–7228.20 và chưa gia công quá mức cán nóng, kéo nóng hoặc ép đùn theo wco.722830, thêm donVi: null, bỏ trường hoi lộ mã đích)."
+   }
+  },
+  {
+   "hs6": "722840",
+   "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+   "op": "=",
+   "value": "bars_and_rods_forged",
+   "hoi": "Có phải thanh và que khác bằng thép hợp kim khác, chưa được gia công quá mức rèn (Steel, alloy; bars and rods, forged - phân nhóm 7228.40) không?",
+   "nguon": "wco.722840",
+   "trich": "722840 Steel, alloy; bars and rods, forged",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7228.40' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole nêu rõ điều kiện không thuộc 7228.10–7228.20 và chưa gia công quá mức rèn.",
+    "sua": {
+     "hs6": "722840",
+     "fact": "laThanhVaQueKhacBangThepHopKimKhacKhongThuoc722810Va722820ChuaGiaCongQuaMucRen",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.722840",
+     "trich": "722840 Steel, alloy; bars and rods, forged"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: chuẩn hóa đúng khuôn tieuChi6 theo AGENTS.md (fact Boole riêng nêu rõ điều kiện thanh và que khác bằng thép hợp kim khác không thuộc 7228.10–7228.20 và chưa gia công quá mức rèn theo wco.722840, thêm donVi: null, bỏ trường hoi lộ mã đích)."
+   }
+  },
+  {
+   "hs6": "722850",
+   "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+   "op": "=",
+   "value": "bars_and_rods_cold_formed_or_cold_finished",
+   "hoi": "Có phải thanh và que khác bằng thép hợp kim khác, chưa được gia công quá mức tạo hình nguội hoặc hoàn thiện nguội (Steel, alloy; bars and rods, cold-formed or cold-finished - phân nhóm 7228.50) không?",
+   "nguon": "wco.722850",
+   "trich": "722850 Steel, alloy; bars and rods, cold-formed or cold-finished",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7228.50' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole nêu rõ điều kiện không thuộc 7228.10–7228.20 và chưa gia công quá mức tạo hình nguội hoặc hoàn thiện nguội (theo Chú giải phân nhóm 7228.50 trong nhom7228.nhom).",
+    "sua": {
+     "hs6": "722850",
+     "fact": "laThanhVaQueKhacBangThepHopKimKhacKhongThuoc722810Va722820ChuaGiaCongQuaMucTaoHinhNguoiHoacHoanThienNguoi",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.722850",
+     "trich": "722850 Steel, alloy; bars and rods, cold-formed or cold-finished"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: chuẩn hóa đúng khuôn tieuChi6 theo AGENTS.md (fact Boole riêng nêu rõ điều kiện không thuộc 7228.10–7228.20 và chưa gia công quá mức tạo hình nguội hoặc hoàn thiện nguội theo wco.722850 và Chú giải phân nhóm 7228.50 trong nhom7228.nhom, thêm donVi: null, bỏ trường hoi lộ mã đích)."
+   }
+  },
+  {
+   "hs6": "722860",
+   "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+   "op": "=",
+   "value": "bars_and_rods_nec_in_7228",
+   "hoi": "Có phải thanh và que khác bằng thép hợp kim khác chưa được chi tiết ở nơi khác trong nhóm 72.28 (Steel, alloy; bars and rods n.e.c. in heading no. 7228 - phân nhóm 7228.60) không?",
+   "nguon": "wco.722860",
+   "trich": "722860 Steel, alloy; bars and rods n.e.c. in heading no. 7228",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7228.60' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole làm rõ phần bù thanh và que khác bằng thép hợp kim khác đã gia công quá mức của 7228.30–7228.50, không thuộc 7228.10–7228.50 và không phải góc, khuôn, hình 7228.70 hay thanh khoan rỗng 7228.80.",
+    "sua": {
+     "hs6": "722860",
+     "fact": "laThanhVaQueKhacBangThepHopKimKhacDaGiaCongQuaMucCua722830Den722850KhongThuoc722810Den722850VaKhongPhai722870Hoac722880",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.722860",
+     "trich": "722860 Steel, alloy; bars and rods n.e.c. in heading no. 7228"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: chuẩn hóa đúng khuôn tieuChi6 theo AGENTS.md (fact Boole riêng làm rõ phần bù thanh và que khác bằng thép hợp kim khác đã gia công quá mức của 7228.30–7228.50, không thuộc 7228.10–7228.50 và không phải 7228.70 hoặc 7228.80 theo wco.722860, thêm donVi: null, bỏ trường hoi lộ mã đích)."
+   }
+  },
+  {
+   "hs6": "722870",
+   "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+   "op": "=",
+   "value": "angles_shapes_and_sections",
+   "hoi": "Có phải các dạng góc, khuôn và hình bằng thép hợp kim khác (Steel, alloy; angles, shapes and sections - phân nhóm 7228.70) không?",
+   "nguon": "wco.722870",
+   "trich": "722870 Steel, alloy; angles, shapes and sections",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7228.70' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole cho thép góc, khuôn và hình (theo Chú giải 1(n) Chương 72) bằng thép hợp kim khác.",
+    "sua": {
+     "hs6": "722870",
+     "fact": "laThepGocKhuonVaHinhBangThepHopKimKhac",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.722870",
+     "trich": "722870 Steel, alloy; angles, shapes and sections"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: chuẩn hóa đúng khuôn tieuChi6 theo AGENTS.md (fact Boole riêng cho thép góc, khuôn và hình bằng thép hợp kim khác theo wco.722870 và Chú giải 1(n) Chương 72, thêm donVi: null, bỏ trường hoi lộ mã đích)."
+   }
+  },
+  {
+   "hs6": "722880",
+   "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+   "op": "=",
+   "value": "hollow_drill_bars_and_rods",
+   "hoi": "Có phải thanh và que khoan rỗng bằng thép hợp kim hoặc không hợp kim (Steel, alloy or non-alloy; hollow drill bars and rods - phân nhóm 7228.80) không?",
+   "nguon": "wco.722880",
+   "trich": "722880 Steel, alloy or non-alloy; hollow drill bars and rods",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "SUA",
+    "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7228.80' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole cho thanh và que khoan rỗng bằng thép hợp kim hoặc không hợp kim đáp ứng Chú giải 1(p) Chương 72.",
+    "sua": {
+     "hs6": "722880",
+     "fact": "laThanhVaQueKhoanRongBangThepHopKimHoacKhongHopKim",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.722880",
+     "trich": "722880 Steel, alloy or non-alloy; hollow drill bars and rods"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: chuẩn hóa đúng khuôn tieuChi6 theo AGENTS.md (fact Boole riêng cho thanh và que khoan rỗng bằng thép hợp kim hoặc không hợp kim đáp ứng Chú giải 1(p) Chương 72 theo wco.722880, thêm donVi: null, bỏ trường hoi lộ mã đích)."
+   }
+  }
+ ],
+ "khongTimThay": []
+}
